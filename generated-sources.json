@@ -1479,16 +1479,16 @@
   },
   {
     "type": "file",
-    "url": "https://registry.npmjs.org/@sentry/browser/-/browser-11.20.0.tgz",
-    "sha512": "fb5707668dc785428d9c23377fc4f3fabcd13c17bd61bf9f31e014139dcf020deb79ae87d07df69143f3e155e26db572bbce70f37ba7cbfc78c1197799c992c7",
-    "dest": "bun_cache/@sentry/browser@11.20.0@@@1",
+    "url": "https://registry.npmjs.org/@sentry/browser/-/browser-11.21.0.tgz",
+    "sha512": "8658004ff7425a4ec06835f9a6521d0d61074365d74597f78803c36b027c8dc950da80999c3dd3332858fcc7d7d3cc2424a305acf8d4e663131932063d152e33",
+    "dest": "bun_cache/@sentry/browser@11.21.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
     "type": "file",
-    "url": "https://registry.npmjs.org/@sentry/browser-utils/-/browser-utils-11.20.0.tgz",
-    "sha512": "00bb7c08570e462545f879d8ab9943e9a9fef8331a0a9cc87b43f3c1b9c86d1a8bc3cdc97503893f52deb583655cfb0602b1f16bf418e42547a93ff6e0f3fb10",
-    "dest": "bun_cache/@sentry/browser-utils@11.20.0@@@1",
+    "url": "https://registry.npmjs.org/@sentry/browser-utils/-/browser-utils-11.21.0.tgz",
+    "sha512": "0ab66e9ecffe78be984de3829589248d685a62a264b37b7507bfa66fb47588b2b959155de2b2f49d3a0d6eb85a1438a13a08c16c868ec9693f56ff4ef686379e",
+    "dest": "bun_cache/@sentry/browser-utils@11.21.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
@@ -1507,37 +1507,37 @@
   },
   {
     "type": "file",
-    "url": "https://registry.npmjs.org/@sentry/core/-/core-11.20.0.tgz",
-    "sha512": "6b2d11a43155b05cda441797f26183ca05a468d56841b7a9cfea58bbbb776813ff13afb016c4273f9e9b4230289e51df3d1ff9cef81808a52984bce79c5898f9",
-    "dest": "bun_cache/@sentry/core@11.20.0@@@1",
+    "url": "https://registry.npmjs.org/@sentry/core/-/core-11.21.0.tgz",
+    "sha512": "b85e4d20cb7f0c04820bc680fcc9769f77ada32a44b10d921e1c004a278cd6a90c79e9c44204ad466f8e0a0c879e22e0b3753ccde8761c164628591f7974393b",
+    "dest": "bun_cache/@sentry/core@11.21.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
     "type": "file",
-    "url": "https://registry.npmjs.org/@sentry/feedback/-/feedback-11.20.0.tgz",
-    "sha512": "13233181658623c43815d5db898d1ca5dc6534c9a3317e545cc149cc64ff12fc11c82e1dcf27767ee82455eb8e7141853383d220c730db5b0c69d1e3f1add131",
-    "dest": "bun_cache/@sentry/feedback@11.20.0@@@1",
+    "url": "https://registry.npmjs.org/@sentry/feedback/-/feedback-11.21.0.tgz",
+    "sha512": "838043a6ec6c9d5ecd0454253f76c55550e793ee41c02237aad12f850a389a899b2ec19fdf9e350e9964281c28de2bb3d16b1be493d2530af04863321cc7c3af",
+    "dest": "bun_cache/@sentry/feedback@11.21.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
     "type": "file",
-    "url": "https://registry.npmjs.org/@sentry/react/-/react-11.20.0.tgz",
-    "sha512": "40994a257cd181d6540abd53ee7e5a6b36169dc362d9f11ec5ef055035ad7d0079b16e05c6659460ef1b0e1cbf1a16bdabcc685f1ab259c00caf93d8d3daf950",
-    "dest": "bun_cache/@sentry/react@11.20.0@@@1",
+    "url": "https://registry.npmjs.org/@sentry/react/-/react-11.21.0.tgz",
+    "sha512": "282d1d078ef94bc93a72cf29d23e9b3f7510e4ce6a4170d5669d142433252ac03edd73dbd85aae587a386700a04b5496cebbfe1c8ca57953d055707fbd031913",
+    "dest": "bun_cache/@sentry/react@11.21.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
     "type": "file",
-    "url": "https://registry.npmjs.org/@sentry/replay/-/replay-11.20.0.tgz",
-    "sha512": "8ef20570bad4fd9067685cf5df1a0a04952d06356b8d685f343e6e04a59e8d33c4a9c9d55add0abe3a683dfa8d42d1e3087e639c286a8976b0a650d7030a7f1d",
-    "dest": "bun_cache/@sentry/replay@11.20.0@@@1",
+    "url": "https://registry.npmjs.org/@sentry/replay/-/replay-11.21.0.tgz",
+    "sha512": "743fc1ed9575adfd0aa12370579a38530697bb68f8765e87ab25330878ca1f628c4bc5d484310919fce62f6dac5f35d52789a62788e4744024ebc3a734aab4d4",
+    "dest": "bun_cache/@sentry/replay@11.21.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
     "type": "file",
-    "url": "https://registry.npmjs.org/@sentry/replay-canvas/-/replay-canvas-11.20.0.tgz",
-    "sha512": "8958954fca2882c3dc2dff27a66c9aa9082c13ec454c70bc617768b195d44c95a07dc26a4def74c7dafa2bd6d1d187b71f623da47522f070e8acbd5d10be1230",
-    "dest": "bun_cache/@sentry/replay-canvas@11.20.0@@@1",
+    "url": "https://registry.npmjs.org/@sentry/replay-canvas/-/replay-canvas-11.21.0.tgz",
+    "sha512": "5da65eef2c5dd292ea7ffc63d08e3226b07c56f4f7829c8c4f8a4393d2c101a11392097d6f466b32f550d49ba2710714961d4e6f5f764185c2477f4725cee643",
+    "dest": "bun_cache/@sentry/replay-canvas@11.21.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
@@ -4142,6 +4142,13 @@
     "url": "https://registry.npmjs.org/@radix-ui/react-use-controllable-state/-/react-use-controllable-state-1.0.0.tgz",
     "sha512": "168843a19be4de611787d016015c914d84784aaeff81abeea1f8259a25c1da0d5a2b26e8503e18b605b12a3f0ee67f946a4e76817438c0acf9205493e2fb491e",
     "dest": "bun_cache/@radix-ui/react-use-controllable-state@1.0.0@@@1",
+    "dest-filename": "package.tgz"
+  },
+  {
+    "type": "file",
+    "url": "https://registry.npmjs.org/@sentry/core/-/core-11.20.0.tgz",
+    "sha512": "6b2d11a43155b05cda441797f26183ca05a468d56841b7a9cfea58bbbb776813ff13afb016c4273f9e9b4230289e51df3d1ff9cef81808a52984bce79c5898f9",
+    "dest": "bun_cache/@sentry/core@11.20.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
