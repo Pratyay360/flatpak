@@ -1720,6 +1720,13 @@
   },
   {
     "type": "file",
+    "url": "https://registry.npmjs.org/@tauri-apps/plugin-cli/-/plugin-cli-2.5.0.tgz",
+    "sha512": "3463a8d3f110a2328c24ba713b3e96dbf54ec0b33e0be1a9f1fcb5dc8e81b44e295d62c147c1ce133fa6cca6b85457b1a321c0d27cdec64be6940192d51a9d68",
+    "dest": "bun_cache/@tauri-apps/plugin-cli@2.5.0@@@1",
+    "dest-filename": "package.tgz"
+  },
+  {
+    "type": "file",
     "url": "https://registry.npmjs.org/@tauri-apps/plugin-clipboard-manager/-/plugin-clipboard-manager-2.5.0.tgz",
     "sha512": "7626d4cb59ca5116035d132f8cd93875e01b4d9e633d0f30084e27a25b79c678abc96817438b0ad869055e85e51db45d3f37d9a6d663f790512df6a503b9bfd9",
     "dest": "bun_cache/@tauri-apps/plugin-clipboard-manager@2.5.0@@@1",
@@ -1748,6 +1755,13 @@
   },
   {
     "type": "file",
+    "url": "https://registry.npmjs.org/@tauri-apps/plugin-notification/-/plugin-notification-2.8.1.tgz",
+    "sha512": "07e38226fd7b5c2150c4085edbe7e7d9b1ea4357f3fe11a7607793fbecaff3eab475a387e68d60857ecc9b15a0a06169ecf39a367e1430e35c9477999fae6624",
+    "dest": "bun_cache/@tauri-apps/plugin-notification@2.8.1@@@1",
+    "dest-filename": "package.tgz"
+  },
+  {
+    "type": "file",
     "url": "https://registry.npmjs.org/@tauri-apps/plugin-opener/-/plugin-opener-2.7.3.tgz",
     "sha512": "366fafeef2c1083cd8671ae6089869320b4fb0fb0ab799b232ced2314fda0633ce980148d51ac77e1333eede4a9718cc3b345c7a5c8dab5fe3d29982f5298154",
     "dest": "bun_cache/@tauri-apps/plugin-opener@2.7.3@@@1",
@@ -1765,6 +1779,13 @@
     "url": "https://registry.npmjs.org/@tauri-apps/plugin-updater/-/plugin-updater-2.14.1.tgz",
     "sha512": "1ebee79419b5c13eb16f0ce367f4b7e9850b6b3bbc30d963e6fbcec0c978edf5c8ec74dae418e5d4f6c31305476994c02b3135559b14cb7e54aa76eb43199843",
     "dest": "bun_cache/@tauri-apps/plugin-updater@2.14.1@@@1",
+    "dest-filename": "package.tgz"
+  },
+  {
+    "type": "file",
+    "url": "https://registry.npmjs.org/@tauri-apps/plugin-upload/-/plugin-upload-2.5.0.tgz",
+    "sha512": "e589753ccf34570bb9f858b75799a49c960eac792475ee415697e0aae026056b9953d430c974a32e9456eea0f2d2c3076e8d6916a5d0d0cca453ce2758485adf",
+    "dest": "bun_cache/@tauri-apps/plugin-upload@2.5.0@@@1",
     "dest-filename": "package.tgz"
   },
   {
@@ -3911,6 +3932,13 @@
     "url": "https://registry.npmjs.org/web-vitals/-/web-vitals-6.2.3.tgz",
     "sha512": "0e6cbebdd3b550f32a5e202d65235aca19787fbf780717ddf785b81c88f61e562d7331107c43a89fdebd99e9a5729707ad3b8e28b6b96da1635fb59b8263aaf8",
     "dest": "bun_cache/web-vitals@6.2.3@@@1",
+    "dest-filename": "package.tgz"
+  },
+  {
+    "type": "file",
+    "url": "https://registry.npmjs.org/webmcp-types/-/webmcp-types-0.2.1.tgz",
+    "sha512": "2a13ac9558df3f83b2f10bd13ebb12a69c62053b373722d4daa14f47f216770b6cc6897fa3978e8f94d941ff835cbc26cf56d343b025891040571652d0cac95a",
+    "dest": "bun_cache/webmcp-types@0.2.1@@@1",
     "dest-filename": "package.tgz"
   },
   {
